@@ -11,8 +11,6 @@ Entonces, ¿Cuál es la topología de red que permita integrar dispositivos con 
 
 Nosotros proponemos una topología en estrella extendida con tres niveles (acceso, distribución y salida WAN), dividida en tres segmentos de red, y la validamos con pruebas de alcance creciente: primero dentro de la casa, después el enlace externo, después extremo a extremo, y al final la navegación real. Cada prueba deja un indicador medible (TTL, latencia, tasa de éxito) y no solo un "sí funcionó".
 
-<img width="672" height="365" alt="image" src="https://github.com/user-attachments/assets/80c77cfd-31c9-47dd-8f87-939f7d3d9da5" />
-
 Dejamos claro desde el inicio qué representa y qué no representa este montaje:
 
 El objeto Cloud-PT funciona aquí como un enlace WAN de acceso, o sea un medio de transporte entre dos routers. No simula Internet enrutado: Router2 y Router3 están en la misma subred punto a punto.
