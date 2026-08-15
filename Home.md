@@ -15,7 +15,8 @@
 <h2>Nuestra respuesta</h2>
 <p>Usamos una topología en estrella extendida con tres niveles (acceso, distribución y salida WAN), dividida en tres segmentos de red, y la validamos con pruebas de alcance creciente: primero dentro de la casa, después el enlace externo, después extremo a extremo, y al final la navegación real. Cada prueba deja un indicador medible (TTL, latencia, tasa de éxito) y no solo un "sí funcionó".</p>
 <h2>Topología implementada</h2>
-<p><img src="https://claude.ai/chat/ARRASTRA_AQUI_LA_IMAGEN" alt="Diagrama lógico de la topología">
+<img width="674" height="382" alt="image" src="https://github.com/user-attachments/assets/1adbed0a-90e9-4a7d-aad5-da9af7e3708e" />
+<h2> <alt="Diagrama lógico de la topología">
 <em>Figura 1. Diagrama lógico de la topología con los tres segmentos de red.</em></p>
 <h2>Alcance y limitaciones</h2>
 <p>Dejamos claro desde el inicio qué representa y qué no representa este montaje:</p>
